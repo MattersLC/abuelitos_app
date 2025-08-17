@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "633644022613",
+    "project_id": "abuelitosapp-e978b",
+    "storage_bucket": "abuelitosapp-e978b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633644022613:android:f6844846ba8a956410cddc",
+        "android_client_info": {
+          "package_name": "com.luca.abuelitos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO0Kks02Y8sd6-I3GIkbvWzQAAhfFGrQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633644022613:android:8abc5e921d81ff1310cddc",
+        "android_client_info": {
+          "package_name": "com.luca.abuelitosapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO0Kks02Y8sd6-I3GIkbvWzQAAhfFGrQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
